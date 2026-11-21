@@ -1,0 +1,21 @@
+{
+  "format": "parquet",
+  "version": 1,
+  "exportedAt": "2026-12-05T06:25:55.963Z",
+  "snapshot": {
+    "timestamp": "2026-12-05T06:25:48.026Z",
+    "id": "6460:6460:"
+  },
+  "tables": {
+    "messages": {
+      "csv": "messages.csv",
+      "parquet": "messages.parquet",
+      "rowCount": 601918
+    },
+    "users": {
+      "csv": "users.csv",
+      "parquet": "users.parquet",
+      "rowCount": 3090
+    }
+  }
+}
